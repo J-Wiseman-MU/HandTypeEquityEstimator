@@ -429,3 +429,6 @@ if (UNIX)
           "${CMAKE_CURRENT_BINARY_DIR}/phevaluatorConfigVersion.cmake"
           DESTINATION "${CMAKE_INSTALL_LIBDIR}/cmake/phevaluator")
 endif()
+
+add_executable(holdem_sim holdem_sim.cpp)
+target_link_libraries(holdem_sim PRIVATE pheval)
