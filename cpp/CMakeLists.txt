@@ -432,3 +432,6 @@ endif()
 
 add_executable(holdem_sim holdem_sim.cpp)
 target_link_libraries(holdem_sim PRIVATE pheval)
+
+add_executable(headsup_enumerator headsup_enumerator.cpp)
+target_link_libraries(headsup_enumerator PRIVATE pheval)

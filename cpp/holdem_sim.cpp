@@ -5,7 +5,7 @@
 
 /*Run 
 cmake -B build && cmake --build build
-In PokerHandEvaluator/cpp to build and compile this progam.
+In PokerHandEvaluator/cpp to build and compile this progam. Executable is built in build folder.
 This program calculates the average equity for the 9 7-card hand types against one random opponent.
 The extra hand types in the Hand_Types enum are strategic hand types that would be calculated in
 a 5 or 6 card version that samples opponent rollouts after the flop and street respectively.*/
@@ -72,7 +72,6 @@ int main(int argc, char* argv[])
     }
     */
     int deal[9];
-    bool winties;
     int card;
     int player_rank;
     int opp_rank;
