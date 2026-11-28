@@ -5,10 +5,13 @@ cmake -B build
 cmake --build build
 
 Then, for the enumerator, run:
+
 ./build/headsup_enumerator
+
 Expect this program to take 2-4 hours to complete. See comments in headsup_enumerator.cpp for details.
 
 For montecarlo sampling of the same space in less time, run:
+
 ./build/holdem_sim {optional integer parameter number of samples, default is 1000}
 
 Known future work is described in the comments of each program.
